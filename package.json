@@ -34,7 +34,7 @@
     "serverless-iam-roles-per-function": "^2.0.2",
     "serverless-offline": "6.7.0",
     "serverless-webpack": "^5.3.5",
-    "terser-webpack-plugin": "^4.2.1",
+    "terser-webpack-plugin": "^5.6.1",
     "webpack": "^4.44.1",
     "webpack-cli": "^3.3.12",
     "webpack-node-externals": "^2.5.2"
@@ -50,7 +50,7 @@
     "axios": "^0.20.0",
     "bignumber.js": "^9.0.0",
     "bluebird": "^3.7.2",
-    "copy-webpack-plugin": "^6.1.0",
+    "copy-webpack-plugin": "^14.0.0",
     "crypto": "^1.0.1",
     "fs": "0.0.1-security",
     "lodash": "^4.17.20",
